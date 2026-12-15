@@ -18,7 +18,7 @@ import sbt.*
  */
 
 object AppDependencies {
-  val bootstrapVersion = "10.7.0"
+  val bootstrapVersion = "10.10.0"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc"       %% "bootstrap-frontend-play-30" % bootstrapVersion,
@@ -28,7 +28,7 @@ object AppDependencies {
     "org.typelevel"     %% "cats-core"                  % "2.13.0",
     "uk.gov.hmrc"       %% "tax-year"                   % "6.0.0",
     "org.webjars.npm"    % "moment"                     % "2.30.1",
-    "uk.gov.hmrc.mongo" %% "hmrc-mongo-play-30"         % "2.14.0"
+    "uk.gov.hmrc.mongo" %% "hmrc-mongo-play-30"         % "2.15.0"
   )
 
   val test: Seq[ModuleID] = Seq(
